@@ -1,0 +1,19 @@
+{
+  "external": 22,
+  "original": 4200,
+  "training": 3360,
+  "overlap": 0,
+  "scored": 22,
+  "metrics": {
+    "svr_desc": {
+      "rmse": 1.2296036819726632,
+      "mae": 1.0204746018496715,
+      "mean_signed_error": -0.2567896152972225
+    },
+    "clogp_linear": {
+      "rmse": 0.9874411943292578,
+      "mae": 0.8187183920803524,
+      "mean_signed_error": 0.2155159488970959
+    }
+  }
+}
